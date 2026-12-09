@@ -11,12 +11,12 @@
   },
   "heartbeat": {
     "last_dispatch": "2026-12-09T22:20:16Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-08T10:54:46Z",
-    "total_runs": 23,
+    "last_status": "failed",
+    "last_failed": "2026-12-09T22:23:11Z",
+    "total_runs": 24,
     "total_successes": 0,
-    "total_failures": 23,
-    "consecutive_failures": 23,
+    "total_failures": 24,
+    "consecutive_failures": 24,
     "success_rate": 0,
     "last_error": "hermes: hermes exited 2: OpenRouter rejected your API key, so the model can't be reached. Update it in Settings → Providers, or run `hermes setup` i"
   }
